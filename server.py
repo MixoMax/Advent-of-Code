@@ -1,4 +1,4 @@
-from aoc_2024 import solve_day_1, solve_day_2, solve_day_3
+from 2024 import solve_day_1, solve_day_2, solve_day_3
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse, FileResponse
 import uvicorn
