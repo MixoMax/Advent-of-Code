@@ -2,7 +2,6 @@
 # @Description: Helper functions for Advent of Code
 # @Author: Linus Horn
 import os
-import re
 
 DEBUG = False
 
@@ -39,14 +38,3 @@ def set_debug(debug: bool):
 def get_debug():
     global DEBUG
     return DEBUG
-
-num_re = re.compile(r"-?\d+")
-
-def nums(s: str) -> list[int | float]:
-    matches = num_re.findall(s)
-    try:
-        return [int(x) if '.' not in x else float(x) for x in matches]
-    except ValueError:
-        printd(f"Warning: Could not convert all matches to numbers in string: {s}")
-        return []
-
